@@ -1080,7 +1080,7 @@ namespace {
         }
 
         ImGui::SameLine();
-        if (ImGui::Button("Settings")) RequestSettingsPopup();
+        if (ImGui::Button(Localisation::Get("launcher.settings").c_str())) RequestSettingsPopup();
 
         ImGui::Spacing();
         ImGui::TextUnformatted(Localisation::Get("launcher.projects").c_str());
@@ -1147,18 +1147,18 @@ namespace {
 
         if (!ImGui::BeginPopupModal("Launcher Settings", nullptr, ImGuiWindowFlags_AlwaysAutoResize)) return;
 
-        ImGui::TextUnformatted("Storage");
-        ImGui::TextWrapped("Choose the parent folder for Projects, EngineVersions, TemplateCache and Logs. Existing files are not moved.");
+        ImGui::TextUnformatted(Localisation::Get("launcher.settings.storage").c_str());
+        ImGui::TextWrapped(Localisation::Get("launcher.settings.storage_description").c_str());
         ImGui::SetNextItemWidth(520.0f);
-        ImGui::InputTextWithHint("##storage_folder", "Absolute folder path; empty uses the default location",
+        ImGui::InputTextWithHint("##storage_folder", Localisation::Get("launcher.settings.storage_hint").c_str(),
                                  storageFolderBuffer, sizeof(storageFolderBuffer));
-        if (ImGui::Button("Use default storage folder")) storageFolderBuffer[0] = '\0';
+        if (ImGui::Button(Localisation::Get("launcher.settings.storage_default").c_str())) storageFolderBuffer[0] = '\0';
 
         ImGui::Separator();
-        ImGui::TextUnformatted("Network proxy");
-        ImGui::Checkbox("Enable proxy", &proxyEnabledSetting);
+        ImGui::TextUnformatted(Localisation::Get("launcher.settings.proxy").c_str());
+        ImGui::Checkbox(Localisation::Get("launcher.settings.proxy_enabled").c_str(), &proxyEnabledSetting);
         ImGui::SetNextItemWidth(520.0f);
-        ImGui::InputTextWithHint("##proxy_url", "http://127.0.0.1:7890", proxyUrlBuffer, sizeof(proxyUrlBuffer));
+        ImGui::InputTextWithHint("##proxy_url", Localisation::Get("launcher.settings.proxy_hint").c_str(), proxyUrlBuffer, sizeof(proxyUrlBuffer));
 
         if (!settingsValidationError.empty()) {
             ImGui::Spacing();
@@ -1171,14 +1171,14 @@ namespace {
                 ? fs::path()
                 : fs::path(storageFolderBuffer);
             if (!selectedFolder.empty() && !selectedFolder.is_absolute()) {
-                settingsValidationError = "Storage folder must be an absolute path.";
+                settingsValidationError = Localisation::Get("launcher.settings.error_storage_absolute");
             } else if (proxyEnabledSetting && std::string(proxyUrlBuffer).empty()) {
-                settingsValidationError = "Enter a proxy URL or disable the proxy.";
+                settingsValidationError = Localisation::Get("launcher.settings.error_proxy_url");
             } else {
                 std::error_code ec;
                 if (!selectedFolder.empty()) fs::create_directories(selectedFolder, ec);
                 if (ec) {
-                    settingsValidationError = "Could not create the selected storage folder: " + ec.message();
+                    settingsValidationError = Localisation::Get("launcher.settings.error_storage_create") + ec.message();
                 } else {
                     (*launcherVariables)["storageFolder"] = selectedFolder.string();
                     (*launcherVariables)["proxyEnabled"] = proxyEnabledSetting;
