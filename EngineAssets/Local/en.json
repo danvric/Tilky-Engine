@@ -3750,5 +3750,16 @@
   "editor.guide.ui_editor.title": "The UI Editor",
   "editor.guide.ui_editor.body": "Menus and the HUD are UI layouts, made in the UI Editor. Press {key:toggle_ui_editor} to open it, and again to go back to the Map. Double-clicking a UI layout in the Asset Browser opens it there too.\n\n- Drag to move things, and drag their handles to resize. Hold {key:ui_keep_aspect} to keep the shape.\n- The arrow keys nudge the selection, by 10 pixels with {key:ui_big_nudge}.\n- {key:ui_toggle_snap} turns snapping on and off; hold {key:ui_disable_snap} to ignore it once.\n- {key:ui_focus_selection} frames the selection.\n\nA layout is saved once and can be shown in many levels: add it in World Settings > UI Layouts. Changing the HUD then changes it everywhere.\n\nUI Text can show a variable, which is how health and ammo counters work, and UI Buttons run events when clicked.",
   "editor.guide.export.title": "Exporting Your Game",
-  "editor.guide.export.body": "When your game is ready to share, open Project Settings and click Export Game... in the Build section, or use the Project menu.\n\nPick the platforms and the renderer, then an empty folder. The export runs in the background while you keep working; a bar in the menu shows its progress.\n\nThe folder then holds your game, ready to zip and share. Whoever gets it runs the program inside and doesn't need the engine.\n\nOnly levels in the Levels list start the game, so check the list first. Editor-only things, such as comments, selection groups and the background picture, are left out of the export."
+  "editor.guide.export.body": "When your game is ready to share, open Project Settings and click Export Game... in the Build section, or use the Project menu.\n\nPick the platforms and the renderer, then an empty folder. The export runs in the background while you keep working; a bar in the menu shows its progress.\n\nThe folder then holds your game, ready to zip and share. Whoever gets it runs the program inside and doesn't need the engine.\n\nOnly levels in the Levels list start the game, so check the list first. Editor-only things, such as comments, selection groups and the background picture, are left out of the export.",
+  "launcher.settings": "Settings",
+  "launcher.settings.storage": "Storage",
+  "launcher.settings.storage_description": "Choose the parent folder for Projects, EngineVersions, TemplateCache and Logs. Existing files are not moved.",
+  "launcher.settings.storage_hint": "Absolute folder path; empty uses the default location",
+  "launcher.settings.storage_default": "Use default storage folder",
+  "launcher.settings.proxy": "Network proxy",
+  "launcher.settings.proxy_enabled": "Enable proxy",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Storage folder must be an absolute path.",
+  "launcher.settings.error_proxy_url": "Enter a proxy URL or disable the proxy.",
+  "launcher.settings.error_storage_create": "Could not create the selected storage folder: "
 }
