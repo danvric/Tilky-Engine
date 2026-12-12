@@ -446,5 +446,16 @@
   "editor.tooltip.component.rigidbody.friction": "Сопротивление скольжению при контакте тела с другой поверхностью.",
   "editor.tooltip.component.ui_transform.anchor_min": "Нормализованная нижняя точка привязки внутри родительского элемента интерфейса. (0,0) — левый нижний угол, (1,1) — правый верхний.",
   "editor.tooltip.component.ui_transform.anchor_max": "Нормализованная верхняя точка привязки внутри родительского элемента интерфейса. Разделение от Min Anchor растягивает элемент.",
-  "editor.tooltip.component.ui_transform.pivot": "Нормализованная точка внутри элемента, используемая как источник для позиционирования, поворота и масштабирования."
+  "editor.tooltip.component.ui_transform.pivot": "Нормализованная точка внутри элемента, используемая как источник для позиционирования, поворота и масштабирования.",
+  "launcher.settings": "Настройки",
+  "launcher.settings.storage": "Хранилище",
+  "launcher.settings.storage_description": "Выберите корневую папку для Projects, EngineVersions, TemplateCache и Logs. Существующие файлы не перемещаются.",
+  "launcher.settings.storage_hint": "Абсолютный путь; пустое поле означает путь по умолчанию",
+  "launcher.settings.storage_default": "Использовать папку по умолчанию",
+  "launcher.settings.proxy": "Сетевой прокси",
+  "launcher.settings.proxy_enabled": "Включить прокси",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Путь к папке должен быть абсолютным.",
+  "launcher.settings.error_proxy_url": "Введите URL прокси или отключите его.",
+  "launcher.settings.error_storage_create": "Не удалось создать выбранную папку: "
 }
