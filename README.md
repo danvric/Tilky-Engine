@@ -623,3 +623,7 @@ RagnarRandom - 25$
 ## 📄 License
 
 Distributed under the Apache License 2.0. See `LICENSE` for details.
+
+## Launcher Storage and Proxy Settings
+
+The launcher settings dialog supports a custom data root for projects, installed engine versions, template cache and logs, plus a shared HTTP/HTTPS proxy for launcher downloads. Existing data is not moved automatically; the launcher configuration remains in the platform's default user-data location so the selected root can be loaded on the next launch.
