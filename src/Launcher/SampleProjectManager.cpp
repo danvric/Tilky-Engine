@@ -12,6 +12,7 @@
 #include <spdlog/spdlog.h>
 
 #include "Headers/Launcher/ArchiveInstaller.hpp"
+#include "Headers/Launcher/NetworkSettings.hpp"
 #include "Headers/Project/ProjectManager.hpp"
 
 using json = nlohmann::json;
@@ -200,6 +201,7 @@ namespace SampleProjectManager {
         session.SetTimeout(cpr::Timeout{MANIFEST_TIMEOUT_MS});
         session.SetConnectTimeout(cpr::ConnectTimeout{CONNECT_TIMEOUT_MS});
         session.SetRedirect(cpr::Redirect{true});
+        LauncherNetwork::ApplyProxy(session);
 
         const cpr::Response response = session.Get();
 
