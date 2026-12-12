@@ -797,5 +797,16 @@
   "sector.parent_cycle_error": "No se puede usar este sector como padre: es este mismo sector o uno de sus hijos.",
   "sector.child_count": "Sectores hijos",
   "wall.tags": "Tags",
-  "entity.tags": "Tags"
+  "entity.tags": "Tags",
+  "launcher.settings": "Ajustes",
+  "launcher.settings.storage": "Almacenamiento",
+  "launcher.settings.storage_description": "Elige la carpeta principal para Projects, EngineVersions, TemplateCache y Logs. Los archivos existentes no se moverán.",
+  "launcher.settings.storage_hint": "Ruta absoluta; vacío usa la ubicación predeterminada",
+  "launcher.settings.storage_default": "Usar carpeta predeterminada",
+  "launcher.settings.proxy": "Proxy de red",
+  "launcher.settings.proxy_enabled": "Activar proxy",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "La carpeta debe ser una ruta absoluta.",
+  "launcher.settings.error_proxy_url": "Introduce la URL del proxy o desactívalo.",
+  "launcher.settings.error_storage_create": "No se pudo crear la carpeta seleccionada: "
 }
