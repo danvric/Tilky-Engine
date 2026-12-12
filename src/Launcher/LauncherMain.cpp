@@ -74,7 +74,9 @@ namespace {
         });
 
         repairField("storageFolder", [](const json& value) {
-            return value.is_string();
+            if (!value.is_string()) return false;
+            const std::string folder = value.get<std::string>();
+            return folder.empty() || fs::path(folder).is_absolute();
         });
 
         repairField("proxyEnabled", [](const json& value) {
@@ -141,7 +143,11 @@ int main(int argc, char** argv) {
         if (bootstrapFile.is_open()) {
             try {
                 bootstrapFile >> bootstrapVariables;
-                if (!bootstrapVariables.is_object()) bootstrapVariables = DefaultLauncherVariables();
+                if (!bootstrapVariables.is_object()) {
+                    bootstrapVariables = DefaultLauncherVariables();
+                } else {
+                    RepairLauncherVariables(bootstrapVariables);
+                }
             } catch (const std::exception&) {
                 bootstrapVariables = DefaultLauncherVariables();
             }
