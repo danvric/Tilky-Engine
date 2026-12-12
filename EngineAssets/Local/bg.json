@@ -261,5 +261,16 @@
   "editor.notification.export_failed_fork_error": "Експортирането е неуспешно: грешка при fork.",
   "editor.notification.export_failed_wait_error": "Експортирането е неуспешно: грешка при изчакване.",
   "editor.notification.export_failed_abnormal_exit": "Експортирането е неуспешно: анормално прекратяване.",
-  "editor.ui.title": "Редактор на интерфейса"
+  "editor.ui.title": "Редактор на интерфейса",
+  "launcher.settings": "Настройки",
+  "launcher.settings.storage": "Съхранение",
+  "launcher.settings.storage_description": "Изберете основната папка за Projects, EngineVersions, TemplateCache и Logs. Съществуващите файлове няма да бъдат преместени.",
+  "launcher.settings.storage_hint": "Абсолютен път; празно поле използва местоположението по подразбиране",
+  "launcher.settings.storage_default": "Използвай папката по подразбиране",
+  "launcher.settings.proxy": "Мрежов прокси",
+  "launcher.settings.proxy_enabled": "Активирай прокси",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Папката трябва да е с абсолютен път.",
+  "launcher.settings.error_proxy_url": "Въведете URL адрес на прокси или го изключете.",
+  "launcher.settings.error_storage_create": "Папката не може да бъде създадена: "
 }
