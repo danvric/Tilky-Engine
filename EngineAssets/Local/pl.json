@@ -82,5 +82,16 @@
   "launcher.input_name": "Nazwa Projektu",
   "launcher.open_project": "Otwórz Projekt",
   "launcher.delete_project": "Usuń Projekt",
-  "launcher.quit": "Wyjście"
+  "launcher.quit": "Wyjście",
+  "launcher.settings": "Ustawienia",
+  "launcher.settings.storage": "Przechowywanie",
+  "launcher.settings.storage_description": "Wybierz folder nadrzędny dla Projects, EngineVersions, TemplateCache i Logs. Istniejące pliki nie zostaną przeniesione.",
+  "launcher.settings.storage_hint": "Ścieżka bezwzględna; puste pole używa domyślnej lokalizacji",
+  "launcher.settings.storage_default": "Użyj domyślnego folderu",
+  "launcher.settings.proxy": "Proxy sieciowe",
+  "launcher.settings.proxy_enabled": "Włącz proxy",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Folder musi mieć ścieżkę bezwzględną.",
+  "launcher.settings.error_proxy_url": "Wprowadź adres proxy lub wyłącz proxy.",
+  "launcher.settings.error_storage_create": "Nie można utworzyć wybranego folderu: "
 }
