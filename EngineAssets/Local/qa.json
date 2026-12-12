@@ -82,5 +82,16 @@
   "launcher.input_name": "Жобаның атауы",
   "launcher.open_project": "Жобаны ашу",
   "launcher.delete_project": "Жобаны кетіру",
-  "launcher.quit": "Шығу"
+  "launcher.quit": "Шығу",
+  "launcher.settings": "Параметрлер",
+  "launcher.settings.storage": "Сақтау орны",
+  "launcher.settings.storage_description": "Projects, EngineVersions, TemplateCache және Logs үшін негізгі буманы таңдаңыз. Бар файлдар көшірілмейді.",
+  "launcher.settings.storage_hint": "Абсолютті жол; бос болса әдепкі орын қолданылады",
+  "launcher.settings.storage_default": "Әдепкі буманы пайдалану",
+  "launcher.settings.proxy": "Желі проксиі",
+  "launcher.settings.proxy_enabled": "Проксиді қосу",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Сақтау бумасының жолы абсолютті болуы керек.",
+  "launcher.settings.error_proxy_url": "Прокси URL мекенжайын енгізіңіз немесе проксиді өшіріңіз.",
+  "launcher.settings.error_storage_create": "Таңдалған буманы жасау мүмкін болмады: "
 }
