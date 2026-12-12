@@ -455,5 +455,16 @@
   "editor.geometry.hint.drag": "Duvarı taşımak için sürükleyin, uç noktayı taşımak için kare tutamacı sürükleyin. Bağlı duvarlar ortak köşeleri takip eder.",
   "editor.geometry.hint.delete": "Çoklu seçim için Ctrl/Shift ile tıklayın. Delete seçili duvarları siler.",
   "editor.geometry.selected_singular": "%d duvar seçildi",
-  "editor.geometry.selected_plural": "%d duvar seçildi"
+  "editor.geometry.selected_plural": "%d duvar seçildi",
+  "launcher.settings": "Ayarlar",
+  "launcher.settings.storage": "Depolama",
+  "launcher.settings.storage_description": "Projects, EngineVersions, TemplateCache ve Logs için üst klasörü seçin. Mevcut dosyalar taşınmaz.",
+  "launcher.settings.storage_hint": "Mutlak klasör yolu; boş bırakılırsa varsayılan konum kullanılır",
+  "launcher.settings.storage_default": "Varsayılan depolama klasörünü kullan",
+  "launcher.settings.proxy": "Ağ proxy'si",
+  "launcher.settings.proxy_enabled": "Proxy'yi etkinleştir",
+  "launcher.settings.proxy_hint": "http://127.0.0.1:7890",
+  "launcher.settings.error_storage_absolute": "Depolama klasörü mutlak bir yol olmalıdır.",
+  "launcher.settings.error_proxy_url": "Bir proxy URL'si girin veya proxy'yi devre dışı bırakın.",
+  "launcher.settings.error_storage_create": "Seçilen depolama klasörü oluşturulamadı: "
 }
